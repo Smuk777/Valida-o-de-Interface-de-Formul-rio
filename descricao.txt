@@ -1,0 +1,4 @@
+A validação de formulário é um recurso que verifica se os dados informados pelo usuário estão corretos antes do envio. 
+Ela funciona analisando os campos preenchidos e exibindo mensagens caso exista algum erro. 
+Sua finalidade é evitar informações incorretas e melhorar a experiência do usuário. 
+Esse recurso é muito utilizado no desenvolvimento de interfaces web, principalmente em formulários de cadastro, login e contato.
